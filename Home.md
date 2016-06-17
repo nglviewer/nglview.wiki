@@ -15,7 +15,5 @@ locate libcpptraj.so
 ```
 - Install `pytraj`
 ```bash
-git clone https://github.com/Amber-MD/pytraj
-cd pytraj
-python setup.py install
+conda install pytraj -c ambermd
 ```
