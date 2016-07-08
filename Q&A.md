@@ -1,5 +1,4 @@
-Can not import nglview although successfully installed it?
-----------------------------------------------------------
+- Can not import nglview although successfully installed it?
 
 You can try
 
@@ -8,3 +7,11 @@ python -m ipykernel install --user
 ```
 
 Then in your Jupyter notebook, choose the right `kernel`. If you are using `python 2`, make sure to choose `Python 2` kernel.
+
+- widget not shown?
+
+try
+
+```bash
+conda install traitlets=4.2.1 ipywidgets==4.1.1 notebook=4.1.0
+```
