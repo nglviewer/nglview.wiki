@@ -11,6 +11,7 @@ nglview/tests/js/test.js
 ```bash
 source devtools/travis-ci/clone_nbtest.sh
 jupyter notebook --port=8889 &
+
 # if only want to run several basic notebooks, uncomment below
 # python ./devtools/make_test_js.py --basic
 
