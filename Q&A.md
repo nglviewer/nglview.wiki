@@ -18,9 +18,10 @@ conda install traitlets=4.2.1 ipywidgets==4.1.1 notebook=4.1.0
 
 - try `ipywidgets >= 5.0` and want to go back to `ipywidgets 4.1.1`?
 
+supposed you created `ipywidgets5` conda env to test, then if you want to go back to root env
 ```bash
-# uninstall ipywidgets
+source deactivate ipywidgets5
 
-# reenable ipykernel
+# need to re-enable ipykernel
 python -m ipykernel install --user
 ```
