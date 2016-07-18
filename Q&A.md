@@ -15,3 +15,12 @@ try
 ```bash
 conda install traitlets=4.2.1 ipywidgets==4.1.1 notebook=4.1.0
 ```
+
+- try `ipywidgets >= 5.0` and want to go back to `ipywidgets 4.1.1`?
+
+```bash
+# uninstall ipywidgets
+
+# reenable ipykernel
+python -m ipykernel install --user
+```
