@@ -18,3 +18,8 @@ jupyter notebook --port=8889 &
 # npm install -g nightwatch
 nightwatch
 ```
+
+Tips
+====
+
+- Use Google Chrome with `incognito` mode to avoid cache.
