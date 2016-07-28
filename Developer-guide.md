@@ -19,6 +19,12 @@ jupyter notebook --port=8889 &
 nightwatch
 ```
 
+Developer mode
+===============
+```bash
+python setup.py build --npm
+pip install -e .
+```
 Tips
 ====
 
