@@ -12,6 +12,7 @@ $HOME/Library/local/share/jupyter/nbextension/nglview # osx
 # then install new nglview
 ```
 
+If nothing works, try
 ```bash
 pip install ipywidgets
 jupyter nbextension enable --py widgetsnbextension --user
