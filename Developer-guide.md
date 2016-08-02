@@ -29,3 +29,5 @@ Tips
 ====
 
 - Use Google Chrome with `incognito` mode to avoid cache.
+
+- If you don't see the effect from your change with js files, might need to clear the web-browser cache.
