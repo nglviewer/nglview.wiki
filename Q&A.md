@@ -25,3 +25,7 @@
 > # need to re-enable ipykernel
 > python -m ipykernel install --user
 > ```
+
+### Can I have two MDA.Atomgroups in the same view?
+
+https://github.com/arose/nglview/issues/434
