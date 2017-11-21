@@ -1,3 +1,7 @@
+NOTE: This is outdated. Please see the update here: https://github.com/arose/nglview/blob/master/docs/FAQ.md
+
+PS: Do feel free to buzz us if thing does not work correctly.
+
 ### Can not import nglview although successfully installed it?
 
 > You can try
